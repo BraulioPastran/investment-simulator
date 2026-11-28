@@ -219,8 +219,8 @@
     },
     {
       "symbol": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
-      "exchange": "NMS",
+      "name": "CRWD",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -401,8 +401,8 @@
     },
     {
       "symbol": "CDW",
-      "name": "CDW Corporation",
-      "exchange": "NMS",
+      "name": "CDW",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -591,7 +591,7 @@
     {
       "symbol": "WY",
       "name": "Weyerhaeuser Company",
-      "exchange": "NYSE",
+      "exchange": "NYQ",
       "type": "EQUITY",
       "currency": "USD"
     },
