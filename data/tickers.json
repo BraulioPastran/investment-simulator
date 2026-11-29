@@ -219,8 +219,8 @@
     },
     {
       "symbol": "CRWD",
-      "name": "CRWD",
-      "exchange": "",
+      "name": "CrowdStrike Holdings, Inc.",
+      "exchange": "NMS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -401,8 +401,8 @@
     },
     {
       "symbol": "CDW",
-      "name": "CDW",
-      "exchange": "",
+      "name": "CDW Corporation",
+      "exchange": "NMS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -3760,5 +3760,5 @@
       "currency": "USD"
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
