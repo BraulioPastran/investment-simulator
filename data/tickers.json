@@ -10,7 +10,7 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "exchange": "NAS",
+      "exchange": "NMS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -191,8 +191,8 @@
     },
     {
       "symbol": "ROKU",
-      "name": "Roku Inc",
-      "exchange": "NMS",
+      "name": "ROKU",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -338,8 +338,8 @@
     },
     {
       "symbol": "CDNS",
-      "name": "Cadence Design Systems, Inc.",
-      "exchange": "NMS",
+      "name": "CDNS",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -367,7 +367,7 @@
     {
       "symbol": "FISV",
       "name": "Fiserv, Inc.",
-      "exchange": "NAS",
+      "exchange": "NMS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -471,8 +471,8 @@
     },
     {
       "symbol": "GS",
-      "name": "The Goldman Sachs Group, Inc.",
-      "exchange": "NYQ",
+      "name": "GS",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -681,8 +681,8 @@
     },
     {
       "symbol": "KEY",
-      "name": "KeyCorp",
-      "exchange": "NYQ",
+      "name": "KEY",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -3760,5 +3760,5 @@
       "currency": "USD"
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
