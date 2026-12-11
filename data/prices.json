@@ -1,40 +1,40 @@
 {
   "prices": {
     "VOO": {
-      "current": 649.2949829101562,
+      "current": 646.72998046875,
       "previousClose": 666.0800170898438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VTI": {
-      "current": 348.9599914550781,
+      "current": 347.489990234375,
       "previousClose": 357.9700012207031,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SPY": {
-      "current": 706.3800048828125,
+      "current": 703.5,
       "previousClose": 724.75,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "QQQ": {
-      "current": 635.7999877929688,
+      "current": 632.5999755859375,
       "previousClose": 653.6900024414062,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AAPL": {
-      "current": 343.0199890136719,
+      "current": 341.42999267578125,
       "previousClose": 352.2699890136719,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MSFT": {
-      "current": 444.7799987792969,
+      "current": 441.6000061035156,
       "previousClose": 457.8900146484375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CCJ": {
       "current": 104.75,
@@ -42,94 +42,94 @@
       "updated": "2026-05-26"
     },
     "NEE": {
-      "current": 82.54000091552734,
+      "current": 82.43000030517578,
       "previousClose": 84.91000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VEA": {
-      "current": 66.26000213623047,
+      "current": 65.86000061035156,
       "previousClose": 68.12999725341797,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VT": {
-      "current": 146.5666961669922,
+      "current": 146,
       "previousClose": 150.5,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NVDA": {
-      "current": 126.05500030517578,
+      "current": 125.56999969482422,
       "previousClose": 132.82000732421875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GOOGL": {
-      "current": 272.6499938964844,
+      "current": 271.9800109863281,
       "previousClose": 282.5400085449219,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AMZN": {
-      "current": 249.75,
+      "current": 249.88999938964844,
       "previousClose": 257.54998779296875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "META": {
-      "current": 646.2100219726562,
+      "current": 649.3400268554688,
       "previousClose": 651.1699829101562,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TSLA": {
-      "current": 349.664794921875,
+      "current": 347.8699951171875,
       "previousClose": 349.0199890136719,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AMD": {
-      "current": 414.8500061035156,
+      "current": 407.45001220703125,
       "previousClose": 437.8500061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "INTC": {
-      "current": 53.69499969482422,
+      "current": 53.279998779296875,
       "previousClose": 57.54999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CRM": {
-      "current": 168.39500427246094,
+      "current": 169.4199981689453,
       "previousClose": 174.77000427246094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ADBE": {
-      "current": 199.96499633789062,
+      "current": 204.02000427246094,
       "previousClose": 208.10000610351562,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NFLX": {
-      "current": 60.04499816894531,
+      "current": 59.9900016784668,
       "previousClose": 59.939998626708984,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PYPL": {
-      "current": 54.44499969482422,
+      "current": 54.560001373291016,
       "previousClose": 56.810001373291016,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SHOP": {
-      "current": 146.00999450683594,
+      "current": 146.1999969482422,
       "previousClose": 154.0800018310547,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SQ": {
       "current": null,
@@ -138,274 +138,274 @@
       "updated": null
     },
     "UBER": {
-      "current": 61.040000915527344,
+      "current": 60.54999923706055,
       "previousClose": 61.56999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LYFT": {
-      "current": 15.079999923706055,
+      "current": 15.220000267028809,
       "previousClose": 15.760000228881836,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "COIN": {
-      "current": 99.19999694824219,
+      "current": 100.58999633789062,
       "previousClose": 107.38999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SNOW": {
-      "current": 285.9750061035156,
+      "current": 279.3900146484375,
       "previousClose": 292.239990234375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NOW": {
-      "current": 80.52999877929688,
+      "current": 79.94999694824219,
       "previousClose": 83.9800033569336,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PLTR": {
-      "current": 184.0500030517578,
+      "current": 180.8699951171875,
       "previousClose": 188.41000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NET": {
-      "current": 337.7950134277344,
+      "current": 330.8699951171875,
       "previousClose": 349.6000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DDOG": {
-      "current": 177.9600067138672,
+      "current": 174.41000366210938,
       "previousClose": 184.8300018310547,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SNAP": {
-      "current": 5.295000076293945,
+      "current": 5.239999771118164,
       "previousClose": 5.329999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DOCU": {
-      "current": 82.6500015258789,
+      "current": 83.2699966430664,
       "previousClose": 84.31999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ZM": {
-      "current": 89.02999877929688,
+      "current": 88.30999755859375,
       "previousClose": 89.8499984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SPOT": {
-      "current": 632.7100219726562,
+      "current": 635.77001953125,
       "previousClose": 648.3599853515625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ROKU": {
       "current": 160.52000427246094,
       "previousClose": null,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TEAM": {
-      "current": 127.32499694824219,
+      "current": 128.5,
       "previousClose": 133.58999633789062,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WDAY": {
-      "current": 166.4600067138672,
+      "current": 166.35000610351562,
       "previousClose": 172.24000549316406,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PANW": {
-      "current": 447.30999755859375,
+      "current": 439.1199951171875,
       "previousClose": 455.8699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CRWD": {
-      "current": 235.25,
+      "current": 234.57000732421875,
       "previousClose": 246.3699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ZS": {
-      "current": 263.8599853515625,
+      "current": 262.3299865722656,
       "previousClose": 275.07000732421875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "OKTA": {
-      "current": 198.60000610351562,
+      "current": 196.27999877929688,
       "previousClose": 208.55999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HUBS": {
-      "current": 173.6999969482422,
+      "current": 173.47999572753906,
       "previousClose": 179.16000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TWLO": {
-      "current": 174.6750030517578,
+      "current": 169.1300048828125,
       "previousClose": 180.9199981689453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MSTR": {
-      "current": 63.7400016784668,
+      "current": 64.33000183105469,
       "previousClose": 70.0999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SAP": {
-      "current": 200.19500732421875,
+      "current": 199.27999877929688,
       "previousClose": 207.5,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ORCL": {
-      "current": 97.26499938964844,
+      "current": 96.76000213623047,
       "previousClose": 99.3499984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IBM": {
-      "current": 276.5450134277344,
+      "current": 278.3800048828125,
       "previousClose": 283.5899963378906,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "QCOM": {
-      "current": 153.94000244140625,
+      "current": 151.9600067138672,
       "previousClose": 160.97000122070312,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TXN": {
-      "current": 270.3500061035156,
+      "current": 269.7900085449219,
       "previousClose": 284.5199890136719,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AVGO": {
-      "current": 323.4278869628906,
+      "current": 322.6600036621094,
       "previousClose": 316.3699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MU": {
-      "current": 725.4500122070312,
+      "current": 709.77001953125,
       "previousClose": 739.0800170898438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AMAT": {
-      "current": 302.2149963378906,
+      "current": 296.8999938964844,
       "previousClose": 325.9800109863281,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LRCX": {
-      "current": 180.60000610351562,
+      "current": 177.8699951171875,
       "previousClose": 191.72000122070312,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KLAC": {
-      "current": 137.75999450683594,
+      "current": 136.25,
       "previousClose": 143.60000610351562,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SNPS": {
-      "current": 446.30999755859375,
+      "current": 442.3699951171875,
       "previousClose": 457.3299865722656,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CDNS": {
-      "current": 301.2699890136719,
+      "current": 297.3299865722656,
       "previousClose": 311.8699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "INTU": {
-      "current": 273.57000732421875,
+      "current": 279.30999755859375,
       "previousClose": 284.44000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ADP": {
-      "current": 316.5,
+      "current": 316.3800048828125,
       "previousClose": 321.8900146484375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FIS": {
-      "current": 23.4950008392334,
+      "current": 23.31999969482422,
       "previousClose": 24.700000762939453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FISV": {
-      "current": 49.40999984741211,
+      "current": 48.779998779296875,
       "previousClose": 51.58000183105469,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GPN": {
-      "current": 86.63999938964844,
+      "current": 86.4800033569336,
       "previousClose": 92.43000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PAYX": {
-      "current": 112.67500305175781,
+      "current": 112.68000030517578,
       "previousClose": 115.41000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ADSK": {
-      "current": 231.02999877929688,
+      "current": 230.9499969482422,
       "previousClose": 237.44000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FFIV": {
-      "current": 391.82000732421875,
+      "current": 387.2699890136719,
       "previousClose": 401.30999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CDW": {
-      "current": 172.77999877929688,
+      "current": 171.60000610351562,
       "previousClose": 183.6699981689453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EA": {
       "current": 209.6999969482422,
       "previousClose": null,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TTWO": {
-      "current": 225.6300048828125,
+      "current": 225.8000030517578,
       "previousClose": 240.50999450683594,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ATVI": {
       "current": null,
@@ -414,70 +414,70 @@
       "updated": null
     },
     "NTDOY": {
-      "current": 13.800000190734863,
+      "current": 13.789999961853027,
       "previousClose": 13.75,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "UBS": {
-      "current": 43.334999084472656,
+      "current": 42.9900016784668,
       "previousClose": 44.529998779296875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NXGL": {
-      "current": 2.9600000381469727,
+      "current": 2.994999885559082,
       "previousClose": 2.9100000858306885,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "JPM": {
-      "current": 304.67999267578125,
+      "current": 303.17999267578125,
       "previousClose": 312.69000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BAC": {
-      "current": 45.51499938964844,
+      "current": 45.31999969482422,
       "previousClose": 46.439998626708984,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WFC": {
-      "current": 77.20999908447266,
+      "current": 76.80999755859375,
       "previousClose": 79.37000274658203,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GS": {
-      "current": 798.1500244140625,
+      "current": 790.6400146484375,
       "previousClose": 816.2100219726562,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MS": {
-      "current": 163.2100067138672,
+      "current": 162.3699951171875,
       "previousClose": 168.44000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "V": {
-      "current": 431.0799865722656,
+      "current": 430.510009765625,
       "previousClose": 439.7200012207031,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MA": {
-      "current": 664.6279907226562,
+      "current": 663.3400268554688,
       "previousClose": 676.7000122070312,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AXP": {
-      "current": 304.43499755859375,
+      "current": 302.17999267578125,
       "previousClose": 311.7200012207031,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DFS": {
       "current": null,
@@ -486,124 +486,124 @@
       "updated": null
     },
     "C": {
-      "current": 110.11000061035156,
+      "current": 108.98999786376953,
       "previousClose": 112.55000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "USB": {
-      "current": 53.814998626708984,
+      "current": 53.41999816894531,
       "previousClose": 55.369998931884766,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PNC": {
-      "current": 202.86000061035156,
+      "current": 200.75,
       "previousClose": 207.9499969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TFC": {
-      "current": 43.224998474121094,
+      "current": 42.93000030517578,
       "previousClose": 44.45000076293945,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SCHW": {
-      "current": 92.447998046875,
+      "current": 92.45999908447266,
       "previousClose": 93.41000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MCO": {
-      "current": 478.68499755859375,
+      "current": 476.1300048828125,
       "previousClose": 498.4599914550781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SPGI": {
-      "current": 461.7850036621094,
+      "current": 460.6099853515625,
       "previousClose": 474.9700012207031,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CME": {
-      "current": 320.2799987792969,
+      "current": 320.42999267578125,
       "previousClose": 323.3599853515625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ICE": {
-      "current": 180.9199981689453,
+      "current": 181.10000610351562,
       "previousClose": 184.08999633789062,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BLK": {
-      "current": 1110.4749755859375,
+      "current": 1091.06005859375,
       "previousClose": 1139.510009765625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VICI": {
-      "current": 23.9950008392334,
+      "current": 23.8799991607666,
       "previousClose": 24.31999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WY": {
-      "current": 20.03499984741211,
+      "current": 19.93000030517578,
       "previousClose": 20.639999389648438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AFL": {
-      "current": 120.31999969482422,
+      "current": 119.7699966430664,
       "previousClose": 124.52999877929688,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MET": {
-      "current": 93.62362670898438,
+      "current": 91.55999755859375,
       "previousClose": 99.05000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PRU": {
-      "current": 111.0999984741211,
+      "current": 109.08000183105469,
       "previousClose": 117.6500015258789,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TRV": {
-      "current": 393.8399963378906,
+      "current": 390.79998779296875,
       "previousClose": 406.1600036621094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ALL": {
-      "current": 263.19500732421875,
+      "current": 260.5299987792969,
       "previousClose": 265.1400146484375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HIG": {
-      "current": 130.39500427246094,
+      "current": 130.1699981689453,
       "previousClose": 133.3699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CB": {
-      "current": 367.3999938964844,
+      "current": 366.3399963378906,
       "previousClose": 372.1199951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AON": {
-      "current": 320.114013671875,
+      "current": 321.5,
       "previousClose": 332.9599914550781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WLTW": {
       "current": null,
@@ -618,214 +618,214 @@
       "updated": null
     },
     "BRO": {
-      "current": 73.29499816894531,
+      "current": 73.75,
       "previousClose": 74.80000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "RF": {
-      "current": 25.225000381469727,
+      "current": 25,
       "previousClose": 25.780000686645508,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KEY": {
-      "current": 18.46500015258789,
+      "current": 18.280000686645508,
       "previousClose": 18.979999542236328,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HBAN": {
-      "current": 13.654999732971191,
+      "current": 13.539999961853027,
       "previousClose": 14.020000457763672,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CFG": {
-      "current": 56.54499816894531,
+      "current": 55.72999954223633,
       "previousClose": 57.88999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "STT": {
-      "current": 156.47999572753906,
+      "current": 155.5800018310547,
       "previousClose": 158.6199951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TROW": {
-      "current": 98.4800033569336,
+      "current": 97.44000244140625,
       "previousClose": 101.43000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NDAQ": {
-      "current": 112.89949798583984,
+      "current": 112.16999816894531,
       "previousClose": 115.95999908447266,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FND": {
-      "current": 46.23500061035156,
+      "current": 46.209999084472656,
       "previousClose": 48.52000045776367,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "UNH": {
-      "current": 349.93499755859375,
+      "current": 346.0199890136719,
       "previousClose": 359.67999267578125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "JNJ": {
-      "current": 260.7200012207031,
+      "current": 257.19000244140625,
       "previousClose": 266.5799865722656,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PFE": {
-      "current": 28.349899291992188,
+      "current": 28.049999237060547,
       "previousClose": 28.3700008392334,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ABBV": {
-      "current": 290.9200134277344,
+      "current": 293.0400085449219,
       "previousClose": 291.5400085449219,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LLY": {
-      "current": 1375.719970703125,
+      "current": 1369.97998046875,
       "previousClose": 1407.68994140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MRK": {
-      "current": 139.8699951171875,
+      "current": 139.47999572753906,
       "previousClose": 141.91000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TMO": {
-      "current": 676.7550048828125,
+      "current": 673.8800048828125,
       "previousClose": 696.4000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ABT": {
-      "current": 102.91000366210938,
+      "current": 103.18000030517578,
       "previousClose": 105.08000183105469,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BMY": {
-      "current": 61.754337310791016,
+      "current": 61,
       "previousClose": 62.349998474121094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AMGN": {
-      "current": 472.17999267578125,
+      "current": 471.6700134277344,
       "previousClose": 481.9200134277344,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GILD": {
-      "current": 169.5749969482422,
+      "current": 169.38999938964844,
       "previousClose": 171.57000732421875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CVS": {
-      "current": 82.37999725341797,
+      "current": 82.05000305175781,
       "previousClose": 83.76000213623047,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ISRG": {
-      "current": 396.8299865722656,
+      "current": 395.6400146484375,
       "previousClose": 412.6300048828125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MDT": {
-      "current": 90.05999755859375,
+      "current": 89.86000061035156,
       "previousClose": 93,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SYK": {
-      "current": 296.739990234375,
+      "current": 294.9700012207031,
       "previousClose": 305.8500061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ZTS": {
-      "current": 81.11000061035156,
+      "current": 81.81999969482422,
       "previousClose": 83.37999725341797,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "REGN": {
-      "current": 1045.3050537109375,
+      "current": 1035.5999755859375,
       "previousClose": 1052.010009765625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BIIB": {
-      "current": 299.614990234375,
+      "current": 301.4100036621094,
       "previousClose": 302.1499938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MRNA": {
-      "current": 237.30999755859375,
+      "current": 238.6999969482422,
       "previousClose": 250.36000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NVAX": {
-      "current": 7.554999828338623,
+      "current": 7.610000133514404,
       "previousClose": 7.909999847412109,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DHR": {
-      "current": 223.9199981689453,
+      "current": 222.14999389648438,
       "previousClose": 230.64999389648438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EW": {
-      "current": 105.35060119628906,
+      "current": 105.05999755859375,
       "previousClose": 106.30999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VRTX": {
-      "current": 530.5900268554688,
+      "current": 524.5800170898438,
       "previousClose": 541.0700073242188,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IQV": {
-      "current": 257.16400146484375,
+      "current": 254.99000549316406,
       "previousClose": 260.69000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IDXX": {
-      "current": 707.0449829101562,
+      "current": 707.5900268554688,
       "previousClose": 719.469970703125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ALGN": {
-      "current": 148.0749969482422,
+      "current": 144.9600067138672,
       "previousClose": 153.8699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HOLX": {
       "current": 76.01000213623047,
@@ -834,58 +834,58 @@
       "updated": "2026-06-08"
     },
     "DGX": {
-      "current": 266.5,
+      "current": 265.94000244140625,
       "previousClose": 269.9100036621094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LH": {
-      "current": 376.7699890136719,
+      "current": 378.0799865722656,
       "previousClose": 386.3800048828125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XRAY": {
-      "current": 7.925000190734863,
+      "current": 7.800000190734863,
       "previousClose": 8.390000343322754,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HCA": {
-      "current": 471.4200134277344,
+      "current": 477.1300048828125,
       "previousClose": 476.04998779296875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CNC": {
-      "current": 61.39500045776367,
+      "current": 61.849998474121094,
       "previousClose": 64.36000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HUM": {
-      "current": 431.6300048828125,
+      "current": 425.25,
       "previousClose": 424,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CI": {
-      "current": 265.3500061035156,
+      "current": 265.2900085449219,
       "previousClose": 268.19000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MOH": {
-      "current": 210,
+      "current": 211.64999389648438,
       "previousClose": 220.0800018310547,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "OMC": {
-      "current": 91.68499755859375,
+      "current": 91.79000091552734,
       "previousClose": 94.73999786376953,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BACH": {
       "current": null,
@@ -894,148 +894,148 @@
       "updated": null
     },
     "RVTY": {
-      "current": 148.7899932861328,
+      "current": 147.52000427246094,
       "previousClose": 151.5399932861328,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TECH": {
       "current": 72.98999786376953,
       "previousClose": null,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BOLT": {
-      "current": 5.079999923706055,
+      "current": 4.96999979019165,
       "previousClose": 5.070000171661377,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PG": {
-      "current": 174.14999389648438,
+      "current": 173.72999572753906,
       "previousClose": 176.52999877929688,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KO": {
-      "current": 94.34449768066406,
+      "current": 95.18000030517578,
       "previousClose": 96.08000183105469,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PEP": {
-      "current": 133.0749969482422,
+      "current": 134.1699981689453,
       "previousClose": 136.4600067138672,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MCD": {
-      "current": 282,
+      "current": 283.32000732421875,
       "previousClose": 282.29998779296875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SBUX": {
-      "current": 103.88500213623047,
+      "current": 104.19000244140625,
       "previousClose": 108.08000183105469,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NKE": {
-      "current": 34.26499938964844,
+      "current": 34.09000015258789,
       "previousClose": 35.25,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DIS": {
-      "current": 132.7050018310547,
+      "current": 132.41000366210938,
       "previousClose": 133.1699981689453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CMCSA": {
-      "current": 26.5049991607666,
+      "current": 26.280000686645508,
       "previousClose": 27.170000076293945,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "T": {
-      "current": 22.25909996032715,
+      "current": 22.469999313354492,
       "previousClose": 22.329999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VZ": {
-      "current": 47.845001220703125,
+      "current": 48.0099983215332,
       "previousClose": 48.400001525878906,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TMUS": {
-      "current": 161.22000122070312,
+      "current": 161.42999267578125,
       "previousClose": 163.14999389648438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HD": {
-      "current": 343.7250061035156,
+      "current": 345.1499938964844,
       "previousClose": 350.6199951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LOW": {
-      "current": 230.22999572753906,
+      "current": 228.38999938964844,
       "previousClose": 235.14999389648438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WMT": {
-      "current": 124.33999633789062,
+      "current": 124.62000274658203,
       "previousClose": 126.22000122070312,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TGT": {
-      "current": 165.60000610351562,
+      "current": 164.99000549316406,
       "previousClose": 171.77000427246094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "COST": {
-      "current": 1070.614990234375,
+      "current": 1066.3199462890625,
       "previousClose": 1081.25,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LULU": {
-      "current": 94.08540344238281,
+      "current": 94.18000030517578,
       "previousClose": 99.63999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ROST": {
-      "current": 189.72500610351562,
+      "current": 189.9600067138672,
       "previousClose": 194.99000549316406,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DG": {
-      "current": 133.69500732421875,
+      "current": 134.8300018310547,
       "previousClose": 134.6699981689453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DLTR": {
-      "current": 143.58999633789062,
+      "current": 144.58999633789062,
       "previousClose": 145.83999633789062,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "URBN": {
-      "current": 69.7300033569336,
+      "current": 69.4000015258789,
       "previousClose": 71.86000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GPS": {
       "current": null,
@@ -1044,52 +1044,52 @@
       "updated": null
     },
     "AZO": {
-      "current": 3140.1650390625,
+      "current": 3162.050048828125,
       "previousClose": 3080.5,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ORLY": {
-      "current": 91.0199966430664,
+      "current": 90.94999694824219,
       "previousClose": 91.13999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CPRT": {
-      "current": 31.415000915527344,
+      "current": 31.950000762939453,
       "previousClose": 30.579999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KMX": {
-      "current": 50.150001525878906,
+      "current": 50.040000915527344,
       "previousClose": 50.77000045776367,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GPC": {
-      "current": 123.51000213623047,
+      "current": 123.41000366210938,
       "previousClose": 126.62000274658203,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SBH": {
-      "current": 17.549999237060547,
+      "current": 17.469999313354492,
       "previousClose": 18.34000015258789,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TJX": {
-      "current": 133.71499633789062,
+      "current": 133.00999450683594,
       "previousClose": 137.61000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BURL": {
-      "current": 212.8800048828125,
+      "current": 213.7100067138672,
       "previousClose": 221.61000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FL": {
       "current": null,
@@ -1098,22 +1098,22 @@
       "updated": null
     },
     "ULTA": {
-      "current": 635.3800048828125,
+      "current": 636.5499877929688,
       "previousClose": 657.9600219726562,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "M": {
-      "current": 18.950000762939453,
+      "current": 18.8700008392334,
       "previousClose": 19.65999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KSS": {
-      "current": 23.049999237060547,
+      "current": 23.299999237060547,
       "previousClose": 24.200000762939453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "JWN": {
       "current": null,
@@ -1122,52 +1122,52 @@
       "updated": null
     },
     "DRI": {
-      "current": 231.11500549316406,
+      "current": 233.1300048828125,
       "previousClose": 233.88999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CMG": {
-      "current": 39.06999969482422,
+      "current": 39.400001525878906,
       "previousClose": 40.79999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WYNN": {
-      "current": 82.79499816894531,
+      "current": 83.45999908447266,
       "previousClose": 84.63999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MGM": {
-      "current": 32.665000915527344,
+      "current": 32.959999084472656,
       "previousClose": 33.29999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CZR": {
-      "current": 29.46500015258789,
+      "current": 29.420000076293945,
       "previousClose": 29.520000457763672,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LVS": {
-      "current": 36.48870086669922,
+      "current": 36.90999984741211,
       "previousClose": 37.09000015258789,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HAS": {
-      "current": 118.86000061035156,
+      "current": 117.33000183105469,
       "previousClose": 120.19999694824219,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MAT": {
-      "current": 14.375,
+      "current": 14.329999923706055,
       "previousClose": 14.65999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IPG": {
       "current": null,
@@ -1176,256 +1176,256 @@
       "updated": null
     },
     "NWS": {
-      "current": 29.520000457763672,
+      "current": 29.579999923706055,
       "previousClose": 30.40999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NWSA": {
-      "current": 26.271699905395508,
+      "current": 26.360000610351562,
       "previousClose": 26.940000534057617,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BA": {
-      "current": 157.33999633789062,
+      "current": 158.0399932861328,
       "previousClose": 162.39999389648438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CAT": {
-      "current": 533.1699829101562,
+      "current": 530.2000122070312,
       "previousClose": 574.8699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HON": {
-      "current": 229.40499877929688,
+      "current": 227.16000366210938,
       "previousClose": 235.8300018310547,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "UPS": {
-      "current": 109.58999633789062,
+      "current": 109.2300033569336,
       "previousClose": 113.80000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FDX": {
-      "current": 299.70001220703125,
+      "current": 300.0199890136719,
       "previousClose": 307.1600036621094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "RTX": {
-      "current": 204.4250030517578,
+      "current": 204.72000122070312,
       "previousClose": 205.6199951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GE": {
-      "current": 336.7049865722656,
+      "current": 335,
       "previousClose": 346.1199951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MMM": {
-      "current": 186.58999633789062,
+      "current": 184.4600067138672,
       "previousClose": 192.72999572753906,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EMR": {
-      "current": 154.4149932861328,
+      "current": 152.83999633789062,
       "previousClose": 161.4600067138672,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DE": {
-      "current": 638.6400146484375,
+      "current": 634.52001953125,
       "previousClose": 663.8800048828125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CMI": {
-      "current": 424.9750061035156,
+      "current": 422.6199951171875,
       "previousClose": 441.9700012207031,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SWK": {
-      "current": 102.16000366210938,
+      "current": 100.16000366210938,
       "previousClose": 106.9800033569336,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ITW": {
-      "current": 277.8550109863281,
+      "current": 275.9599914550781,
       "previousClose": 285.69000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ETN": {
-      "current": 323.44000244140625,
+      "current": 319.92999267578125,
       "previousClose": 336.55999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "APH": {
-      "current": 73.62000274658203,
+      "current": 73.26000213623047,
       "previousClose": 77.31999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PH": {
-      "current": 933.2700805664062,
+      "current": 924.219970703125,
       "previousClose": 965.9000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ROK": {
-      "current": 391.3500061035156,
+      "current": 384.3699951171875,
       "previousClose": 399.30999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CARR": {
-      "current": 52.07500076293945,
+      "current": 51.20000076293945,
       "previousClose": 54.16999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "OTIS": {
-      "current": 71.44999694824219,
+      "current": 71.72000122070312,
       "previousClose": 73.76000213623047,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WM": {
-      "current": 242.5,
+      "current": 242.4499969482422,
       "previousClose": 244.16000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "RSG": {
-      "current": 246.82000732421875,
+      "current": 246.5800018310547,
       "previousClose": 249.4499969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FAST": {
-      "current": 52.27000045776367,
+      "current": 51.689998626708984,
       "previousClose": 53.439998626708984,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PCAR": {
-      "current": 107.80500030517578,
+      "current": 106.75,
       "previousClose": 110.87000274658203,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "JCI": {
-      "current": 135.25999450683594,
+      "current": 133.63999938964844,
       "previousClose": 139.27000427246094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PWR": {
-      "current": 605.4199829101562,
+      "current": 598.5700073242188,
       "previousClose": 640.3099975585938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VRSN": {
-      "current": 324.1600036621094,
+      "current": 321.9700012207031,
       "previousClose": 327.25,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FTV": {
-      "current": 64.47000122070312,
+      "current": 63.95000076293945,
       "previousClose": 66.91999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AME": {
-      "current": 228.60000610351562,
+      "current": 224.4199981689453,
       "previousClose": 236.94000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XYL": {
-      "current": 96.44499969482422,
+      "current": 96.08999633789062,
       "previousClose": 99.16999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LDOS": {
-      "current": 143,
+      "current": 143.3000030517578,
       "previousClose": 142.38999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WAB": {
-      "current": 284.4599914550781,
+      "current": 281.82000732421875,
       "previousClose": 293.20001220703125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NDSN": {
-      "current": 320.55999755859375,
+      "current": 317.2900085449219,
       "previousClose": 331.4700012207031,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IR": {
-      "current": 83.91500091552734,
+      "current": 83.11000061035156,
       "previousClose": 88.0999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TT": {
-      "current": 397.77130126953125,
+      "current": 394.92999267578125,
       "previousClose": 413.260009765625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TDG": {
-      "current": 1270.9200439453125,
+      "current": 1261.719970703125,
       "previousClose": 1277.989990234375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LUV": {
-      "current": 41.61000061035156,
+      "current": 40.939998626708984,
       "previousClose": 42.84000015258789,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DAL": {
-      "current": 81.01000213623047,
+      "current": 80.16000366210938,
       "previousClose": 82.13999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "UAL": {
-      "current": 103.83000183105469,
+      "current": 102.1500015258789,
       "previousClose": 106.31999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AAL": {
-      "current": 12.039899826049805,
+      "current": 11.819999694824219,
       "previousClose": 12.100000381469727,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ALK": {
-      "current": 35.724998474121094,
+      "current": 35.060001373291016,
       "previousClose": 35.7599983215332,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SAVE": {
       "current": null,
@@ -1434,208 +1434,208 @@
       "updated": null
     },
     "CSX": {
-      "current": 48.5099983215332,
+      "current": 48.209999084472656,
       "previousClose": 49.70000076293945,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NSC": {
-      "current": 323.9649963378906,
+      "current": 321.30999755859375,
       "previousClose": 329.7699890136719,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "UNP": {
-      "current": 287.0799865722656,
+      "current": 284.5799865722656,
       "previousClose": 293.04998779296875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KMB": {
-      "current": 105.19000244140625,
+      "current": 103.7699966430664,
       "previousClose": 106.94000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PPG": {
-      "current": 119.4800033569336,
+      "current": 118.13999938964844,
       "previousClose": 123.13999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SHW": {
-      "current": 346.6199951171875,
+      "current": 344.70001220703125,
       "previousClose": 359.1400146484375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AVY": {
-      "current": 180.67999267578125,
+      "current": 179.69000244140625,
       "previousClose": 184.67999267578125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PKG": {
-      "current": 239.1699981689453,
+      "current": 238.6699981689453,
       "previousClose": 245.3000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CE": {
-      "current": 44.52000045776367,
+      "current": 43.34000015258789,
       "previousClose": 46.84000015258789,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IFF": {
-      "current": 80.84500122070312,
+      "current": 81.12999725341797,
       "previousClose": 82.93000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XOM": {
-      "current": 161.0050048828125,
+      "current": 161.00999450683594,
       "previousClose": 163.30999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CVX": {
-      "current": 210.35499572753906,
+      "current": 210.0800018310547,
       "previousClose": 212.3699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "COP": {
-      "current": 135.8000030517578,
+      "current": 135.1999969482422,
       "previousClose": 136.1199951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SLB": {
-      "current": 46.88999938964844,
+      "current": 46.58000183105469,
       "previousClose": 48.599998474121094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EOG": {
-      "current": 148.72000122070312,
+      "current": 147.92999267578125,
       "previousClose": 150.11000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MPC": {
-      "current": 358.4200134277344,
+      "current": 358.2300109863281,
       "previousClose": 365.8999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PSX": {
-      "current": 245.8800048828125,
+      "current": 246.02999877929688,
       "previousClose": 249.6699981689453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VLO": {
-      "current": 345.239990234375,
+      "current": 345.04998779296875,
       "previousClose": 347.55999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "OXY": {
-      "current": 53.0078010559082,
+      "current": 52.58000183105469,
       "previousClose": 54.400001525878906,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DUK": {
-      "current": 129.2899932861328,
+      "current": 129.08999633789062,
       "previousClose": 129.77999877929688,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SO": {
-      "current": 94.01000213623047,
+      "current": 93.93000030517578,
       "previousClose": 94.54000091552734,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "D": {
-      "current": 65.70500183105469,
+      "current": 65.66999816894531,
       "previousClose": 67.25,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AEP": {
-      "current": 124.58000183105469,
+      "current": 124.06999969482422,
       "previousClose": 127.66999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EXC": {
-      "current": 44.755001068115234,
+      "current": 44.439998626708984,
       "previousClose": 45.15999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SRE": {
-      "current": 79.29000091552734,
+      "current": 78.88999938964844,
       "previousClose": 82.18000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EIX": {
-      "current": 63.01130294799805,
+      "current": 62.56999969482422,
       "previousClose": 63.72999954223633,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DOW": {
-      "current": 27.125,
+      "current": 27.010000228881836,
       "previousClose": 28.209999084472656,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DD": {
-      "current": 154.5167999267578,
+      "current": 152.05999755859375,
       "previousClose": 159.38999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LYB": {
-      "current": 50.970001220703125,
+      "current": 50.400001525878906,
       "previousClose": 53,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "APD": {
-      "current": 299.6099853515625,
+      "current": 297.8299865722656,
       "previousClose": 309.0199890136719,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FANG": {
-      "current": 180.32000732421875,
+      "current": 180.5,
       "previousClose": 182.25,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HAL": {
-      "current": 30.399999618530273,
+      "current": 30.229999542236328,
       "previousClose": 31.469999313354492,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BKR": {
-      "current": 46.79499816894531,
+      "current": 46.720001220703125,
       "previousClose": 48.720001220703125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DVN": {
-      "current": 43.03499984741211,
+      "current": 43.08000183105469,
       "previousClose": 43.45000076293945,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PXD": {
       "current": null,
@@ -1650,10 +1650,10 @@
       "updated": null
     },
     "APA": {
-      "current": 43.48500061035156,
+      "current": 43.58000183105469,
       "previousClose": 44.88999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CTRA": {
       "current": 32.560001373291016,
@@ -1662,28 +1662,28 @@
       "updated": "2026-07-09"
     },
     "LIN": {
-      "current": 509.3900146484375,
+      "current": 507.9800109863281,
       "previousClose": 519.9600219726562,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IP": {
-      "current": 29.899999618530273,
+      "current": 29.520000457763672,
       "previousClose": 31.209999084472656,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GLD": {
-      "current": 341.0400085449219,
+      "current": 338.1400146484375,
       "previousClose": 352.7099914550781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SLV": {
-      "current": 39.88999938964844,
+      "current": 39.27000045776367,
       "previousClose": 42.5099983215332,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     " copper": {
       "current": null,
@@ -1692,274 +1692,274 @@
       "updated": null
     },
     "DBO": {
-      "current": 22.209999084472656,
+      "current": 22.149999618530273,
       "previousClose": 22.290000915527344,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AMT": {
-      "current": 188.5050048828125,
+      "current": 188.02000427246094,
       "previousClose": 190.64999389648438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PLD": {
-      "current": 125.3949966430664,
+      "current": 124.54000091552734,
       "previousClose": 127.30000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CCI": {
-      "current": 85.9000015258789,
+      "current": 86.18000030517578,
       "previousClose": 87.26000213623047,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EQIX": {
-      "current": 991.9099731445312,
+      "current": 978.3800048828125,
       "previousClose": 1015.5800170898438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SPG": {
-      "current": 227.82000732421875,
+      "current": 226.16000366210938,
       "previousClose": 231.85000610351562,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "O": {
-      "current": 58.81999969482422,
+      "current": 58.59000015258789,
       "previousClose": 59.29999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "WELL": {
-      "current": 250.47999572753906,
+      "current": 250.75999450683594,
       "previousClose": 252.41000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DLR": {
-      "current": 164.35000610351562,
+      "current": 161.8000030517578,
       "previousClose": 170.55999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AVB": {
       "current": 184.05999755859375,
       "previousClose": null,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EQR": {
       "current": 63.65999984741211,
       "previousClose": null,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ED": {
-      "current": 118.47000122070312,
+      "current": 118.7699966430664,
       "previousClose": 118.88999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PEG": {
-      "current": 73.55999755859375,
+      "current": 73.69999694824219,
       "previousClose": 75.66000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ES": {
-      "current": 70.70999908447266,
+      "current": 70.36000061035156,
       "previousClose": 71.18000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AWK": {
-      "current": 156.88499450683594,
+      "current": 158.11000061035156,
       "previousClose": 157.1699981689453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NI": {
-      "current": 43.939998626708984,
+      "current": 43.880001068115234,
       "previousClose": 44.61000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ETR": {
-      "current": 105.79000091552734,
+      "current": 104.48999786376953,
       "previousClose": 107.0199966430664,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AEE": {
-      "current": 109.43499755859375,
+      "current": 109.12000274658203,
       "previousClose": 110.55000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CMS": {
-      "current": 70.51000213623047,
+      "current": 70.30000305175781,
       "previousClose": 70.41999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ATO": {
-      "current": 168.33999633789062,
+      "current": 168.1699981689453,
       "previousClose": 169.6199951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "CNP": {
-      "current": 41.17499923706055,
+      "current": 41.150001525878906,
       "previousClose": 41.72999954223633,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DTE": {
-      "current": 135.9600067138672,
+      "current": 135.72999572753906,
       "previousClose": 137,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FE": {
-      "current": 45.78499984741211,
+      "current": 45.56999969482422,
       "previousClose": 46.41999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EVRG": {
-      "current": 84.93000030517578,
+      "current": 83.55999755859375,
       "previousClose": 85.45999908447266,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VWO": {
-      "current": 52.744998931884766,
+      "current": 52.70000076293945,
       "previousClose": 54.15999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IWM": {
-      "current": 265.6000061035156,
+      "current": 264.1300048828125,
       "previousClose": 272.44000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EFA": {
-      "current": 99.12000274658203,
+      "current": 98.5,
       "previousClose": 101.80000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EEM": {
-      "current": 57.154998779296875,
+      "current": 57,
       "previousClose": 59,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IVV": {
-      "current": 709.530029296875,
+      "current": 706.6500244140625,
       "previousClose": 727.780029296875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VTSAX": {
-      "current": 174.14999389648438,
-      "previousClose": 174.14999389648438,
+      "current": 174.25999450683594,
+      "previousClose": 174.25999450683594,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FZROX": {
-      "current": 25.43000030517578,
-      "previousClose": 25.420000076293945,
+      "current": 24.690000534057617,
+      "previousClose": 25.43000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FZILX": {
-      "current": 16.030000686645508,
-      "previousClose": 15.970000267028809,
+      "current": 15.529999732971191,
+      "previousClose": 16.030000686645508,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FNDAX": {
       "current": 85.10919952392578,
       "previousClose": 85.37789916992188,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SPHD": {
-      "current": 51.30400085449219,
+      "current": 51.189998626708984,
       "previousClose": 52.119998931884766,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SPYD": {
-      "current": 48.09989929199219,
+      "current": 47.93000030517578,
       "previousClose": 49.060001373291016,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "RSP": {
-      "current": 212.97000122070312,
+      "current": 212.25,
       "previousClose": 218.25999450683594,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IVW": {
-      "current": 121.45999908447266,
+      "current": 120.83999633789062,
       "previousClose": 124.83000183105469,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VGT": {
-      "current": 101.58499908447266,
+      "current": 100.83000183105469,
       "previousClose": 105.06999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VHT": {
-      "current": 334.6600036621094,
+      "current": 333.5,
       "previousClose": 341.3599853515625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VFH": {
-      "current": 132.1999969482422,
+      "current": 131.60000610351562,
       "previousClose": 135.4499969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VIS": {
-      "current": 315.0199890136719,
+      "current": 312.57000732421875,
       "previousClose": 324.6000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VCR": {
-      "current": 379.1600036621094,
+      "current": 378.6499938964844,
       "previousClose": 387.260009765625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VDC": {
-      "current": 245.2449951171875,
+      "current": 245.77000427246094,
       "previousClose": 249.72000122070312,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VDE": {
-      "current": 171.3300018310547,
+      "current": 171.0800018310547,
       "previousClose": 174.17999267578125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VAW": {
-      "current": 218.93890380859375,
+      "current": 217.19000244140625,
       "previousClose": 226.72000122070312,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VGSG": {
       "current": null,
@@ -1968,136 +1968,136 @@
       "updated": null
     },
     "VOX": {
-      "current": 184.11000061035156,
+      "current": 184.42999267578125,
       "previousClose": 187.14999389648438,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLK": {
-      "current": 155.3800048828125,
+      "current": 154.1999969482422,
       "previousClose": 160.8699951171875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLF": {
-      "current": 54.915000915527344,
+      "current": 54.66999816894531,
       "previousClose": 56.20000076293945,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLV": {
-      "current": 180.25999450683594,
+      "current": 179.63999938964844,
       "previousClose": 183.80999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLE": {
-      "current": 61.83000183105469,
+      "current": 61.790000915527344,
       "previousClose": 62.81999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLY": {
-      "current": 114.4000015258789,
+      "current": 114.36000061035156,
       "previousClose": 116.70999908447266,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLP": {
-      "current": 89.71749877929688,
+      "current": 89.91000366210938,
       "previousClose": 91.38999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLI": {
-      "current": 163.5,
+      "current": 162.4600067138672,
       "previousClose": 168.5800018310547,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLB": {
-      "current": 50.060001373291016,
+      "current": 49.75,
       "previousClose": 51.779998779296875,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLRE": {
-      "current": 43.58000183105469,
+      "current": 43.369998931884766,
       "previousClose": 44.20000076293945,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLC": {
-      "current": 109.30999755859375,
+      "current": 109.52999877929688,
       "previousClose": 111.33999633789062,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "QQQM": {
-      "current": 261.6700134277344,
+      "current": 260.510009765625,
       "previousClose": 269.1700134277344,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VUG": {
-      "current": 77.81500244140625,
+      "current": 77.51000213623047,
       "previousClose": 80.08999633789062,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VTV": {
-      "current": 219.40960693359375,
+      "current": 218.57000732421875,
       "previousClose": 224.1999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VO": {
-      "current": 78.88500213623047,
+      "current": 78.55000305175781,
       "previousClose": 81.06999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VB": {
-      "current": 280.17999267578125,
+      "current": 278.9700012207031,
       "previousClose": 287.95001220703125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VNQ": {
-      "current": 94.93499755859375,
+      "current": 94.43000030517578,
       "previousClose": 96.27999877929688,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BND": {
-      "current": 71.2750015258789,
+      "current": 71.25,
       "previousClose": 71.12999725341797,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AGG": {
-      "current": 96.1050033569336,
+      "current": 96.08999633789062,
       "previousClose": 95.91000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SCHD": {
-      "current": 34.437599182128906,
+      "current": 34.349998474121094,
       "previousClose": 35.18000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VSS": {
-      "current": 142.08999633789062,
+      "current": 141.39999389648438,
       "previousClose": 145.6699981689453,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VYMI": {
-      "current": 97.12999725341797,
+      "current": 96.72000122070312,
       "previousClose": 99.43000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DGA": {
       "current": null,
@@ -2106,52 +2106,52 @@
       "updated": null
     },
     "EFG": {
-      "current": 37.58000183105469,
+      "current": 37.34000015258789,
       "previousClose": 38.66999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SCZ": {
-      "current": 79.24500274658203,
+      "current": 78.83000183105469,
       "previousClose": 81.20999908447266,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EUFN": {
-      "current": 36.78499984741211,
+      "current": 36.56999969482422,
       "previousClose": 37.93000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ESGE": {
-      "current": 46.38999938964844,
+      "current": 46.2599983215332,
       "previousClose": 47.869998931884766,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EWJ": {
-      "current": 87.69499969482422,
+      "current": 87.11000061035156,
       "previousClose": 90.12000274658203,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EWZ": {
-      "current": 30.18000030517578,
+      "current": 30.15999984741211,
       "previousClose": 31.18000030517578,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EWC": {
-      "current": 57.33000183105469,
+      "current": 57.099998474121094,
       "previousClose": 58.90999984741211,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EIDO": {
-      "current": 10.510000228881836,
+      "current": 10.489999771118164,
       "previousClose": 10.529999732971191,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EILV": {
       "current": null,
@@ -2160,22 +2160,22 @@
       "updated": null
     },
     "EPOL": {
-      "current": 39.57500076293945,
+      "current": 39.36000061035156,
       "previousClose": 41.25,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "THD": {
-      "current": 64.87000274658203,
+      "current": 64.81999969482422,
       "previousClose": 66,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IDV": {
-      "current": 40.779998779296875,
+      "current": 40.529998779296875,
       "previousClose": 41.720001220703125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VUSA": {
       "current": null,
@@ -2202,10 +2202,10 @@
       "updated": null
     },
     "SWRD": {
-      "current": 2.0399999618530273,
+      "current": 2.119999885559082,
       "previousClose": 2.190000057220459,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EACP": {
       "current": null,
@@ -2220,10 +2220,10 @@
       "updated": null
     },
     "EQQQ": {
-      "current": 34.08000183105469,
+      "current": 33.34000015258789,
       "previousClose": 35.66999816894531,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IEAA": {
       "current": null,
@@ -2256,148 +2256,148 @@
       "updated": null
     },
     "GOVT": {
-      "current": 22.225000381469727,
+      "current": 22.219999313354492,
       "previousClose": 22.190000534057617,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TLT": {
-      "current": 81.55500030517578,
+      "current": 81.55000305175781,
       "previousClose": 81.06999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IEF": {
-      "current": 91.55500030517578,
+      "current": 91.5199966430664,
       "previousClose": 91.26000213623047,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SHY": {
-      "current": 81.33499908447266,
+      "current": 81.31999969482422,
       "previousClose": 81.27999877929688,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TIP": {
-      "current": 104.98500061035156,
+      "current": 104.94999694824219,
       "previousClose": 104.73999786376953,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VCIT": {
-      "current": 79.2750015258789,
+      "current": 79.22000122070312,
       "previousClose": 79.16000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VCLT": {
-      "current": 70.22209930419922,
+      "current": 70.19000244140625,
       "previousClose": 70.05999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VGLT": {
-      "current": 52.34000015258789,
+      "current": 52.33000183105469,
       "previousClose": 52.04999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BSV": {
-      "current": 76.67500305175781,
+      "current": 76.66000366210938,
       "previousClose": 76.58999633789062,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BIV": {
-      "current": 74.07579803466797,
+      "current": 74.04000091552734,
       "previousClose": 73.91000366210938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MUB": {
-      "current": 102.76499938964844,
+      "current": 102.66000366210938,
       "previousClose": 103.0199966430664,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MUNI": {
-      "current": 50.80500030517578,
+      "current": 50.7599983215332,
       "previousClose": 50.880001068115234,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PZA": {
-      "current": 21.704999923706055,
+      "current": 21.6200008392334,
       "previousClose": 21.739999771118164,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ITM": {
-      "current": 45.275001525878906,
+      "current": 45.2599983215332,
       "previousClose": 45.349998474121094,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MLN": {
-      "current": 16.434999465942383,
+      "current": 16.510000228881836,
       "previousClose": 16.489999771118164,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "RYLD": {
-      "current": 14.90999984741211,
+      "current": 14.869999885559082,
       "previousClose": 15.020000457763672,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ARKK": {
-      "current": 69.22000122070312,
+      "current": 68.83000183105469,
       "previousClose": 72.05999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ARKQ": {
-      "current": 99.20999908447266,
+      "current": 98.81999969482422,
       "previousClose": 101.44000244140625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ARKF": {
-      "current": 38.52000045776367,
+      "current": 38.31999969482422,
       "previousClose": 40.060001373291016,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ARKW": {
-      "current": 133.07000732421875,
+      "current": 132.47999572753906,
       "previousClose": 137.1300048828125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ARKB": {
-      "current": 15.744999885559082,
+      "current": 15.680000305175781,
       "previousClose": 16.6200008392334,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GBTC": {
-      "current": 36.61000061035156,
+      "current": 36.45000076293945,
       "previousClose": 38.63999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IBIT": {
-      "current": 26.867599487304688,
+      "current": 26.7549991607666,
       "previousClose": 28.3700008392334,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FBTC": {
-      "current": 41.28499984741211,
+      "current": 41.130001068115234,
       "previousClose": 43.58000183105469,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MINI": {
       "current": null,
@@ -2406,34 +2406,34 @@
       "updated": null
     },
     "MARA": {
-      "current": 5.114999771118164,
+      "current": 5.079999923706055,
       "previousClose": 5.519999980926514,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "RIOT": {
-      "current": 17.590099334716797,
+      "current": 17.809999465942383,
       "previousClose": 18.8799991607666,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HUT": {
-      "current": 59.10499954223633,
+      "current": 59.220001220703125,
       "previousClose": 62.4900016784668,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BITO": {
-      "current": 12.579999923706055,
+      "current": 12.529999732971191,
       "previousClose": 13.289999961853027,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BLOK": {
-      "current": 43.150001525878906,
+      "current": 43,
       "previousClose": 45.33000183105469,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "EMFQ": {
       "current": 21.485000610351562,
@@ -2442,64 +2442,64 @@
       "updated": "2026-09-19"
     },
     "HERO": {
-      "current": 29.678499221801758,
+      "current": 29.270000457763672,
       "previousClose": 29.618999481201172,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KSA": {
-      "current": 35.11000061035156,
+      "current": 35.130001068115234,
       "previousClose": 35.36000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BTC-USD": {
-      "current": 47468.2890625,
-      "previousClose": 50420.12890625,
+      "current": 46535.73828125,
+      "previousClose": 46876.62890625,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ETH-USD": {
-      "current": 1464.4000244140625,
-      "previousClose": 1509.607177734375,
+      "current": 1442.7900390625,
+      "previousClose": 1448.0616455078125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SOL-USD": {
-      "current": 59.130001068115234,
-      "previousClose": 62.384117126464844,
+      "current": 56.93000030517578,
+      "previousClose": 57.8791618347168,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BNB-USD": {
-      "current": 443.4100036621094,
-      "previousClose": 457.971435546875,
+      "current": 439.3399963378906,
+      "previousClose": 440.22650146484375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XRP-USD": {
-      "current": 0.795799970626831,
-      "previousClose": 0.8157320022583008,
+      "current": 0.7773000001907349,
+      "previousClose": 0.7804920077323914,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ADA-USD": {
-      "current": 0.12773999571800232,
-      "previousClose": 0.13071399927139282,
+      "current": 0.12453000247478485,
+      "previousClose": 0.12416700273752213,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DOGE-USD": {
-      "current": 0.04794999957084656,
-      "previousClose": 0.04941999912261963,
+      "current": 0.046959999948740005,
+      "previousClose": 0.046911999583244324,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DOT-USD": {
-      "current": 0.5382999777793884,
-      "previousClose": 0.5385929942131042,
+      "current": 0.5304999947547913,
+      "previousClose": 0.5322480201721191,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MATIC-USD": {
       "current": 0.21823608875274658,
@@ -2508,16 +2508,16 @@
       "updated": "2026-09-19"
     },
     "LINK-USD": {
-      "current": 7.307000160217285,
-      "previousClose": 7.562709808349609,
+      "current": 7.041999816894531,
+      "previousClose": 7.167503833770752,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AVAX-USD": {
-      "current": 5.685999870300293,
-      "previousClose": 5.782598972320557,
+      "current": 5.568999767303467,
+      "previousClose": 5.581034183502197,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "UNI-USD": {
       "current": 0.00016264230362139642,
@@ -2526,118 +2526,118 @@
       "updated": "2026-09-19"
     },
     "ATOM-USD": {
-      "current": 1.0139000415802002,
-      "previousClose": 1.0159929990768433,
+      "current": 0.9954000115394592,
+      "previousClose": 0.9916430115699768,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LTC-USD": {
-      "current": 35.555999755859375,
-      "previousClose": 35.919395446777344,
+      "current": 36.354000091552734,
+      "previousClose": 35.94409942626953,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BCH-USD": {
-      "current": 183.4499969482422,
-      "previousClose": 187.4718780517578,
+      "current": 179.6999969482422,
+      "previousClose": 181.6431121826172,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "XLM-USD": {
-      "current": 0.11883299797773361,
-      "previousClose": 0.12304499745368958,
+      "current": 0.1189740002155304,
+      "previousClose": 0.11718600243330002,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ALGO-USD": {
-      "current": 0.09644000232219696,
-      "previousClose": 0.09418100118637085,
+      "current": 0.09661000221967697,
+      "previousClose": 0.09605400264263153,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "VET-USD": {
-      "current": 0.004029000177979469,
-      "previousClose": 0.004112000111490488,
+      "current": 0.003918999806046486,
+      "previousClose": 0.003951000049710274,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FIL-USD": {
-      "current": 0.3962000012397766,
-      "previousClose": 0.40234699845314026,
+      "current": 0.3824000060558319,
+      "previousClose": 0.3865390121936798,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ICP-USD": {
-      "current": 1.5781999826431274,
-      "previousClose": 1.5872399806976318,
+      "current": 1.5341999530792236,
+      "previousClose": 1.5404469966888428,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SHEL.L": {
-      "current": 3778,
-      "previousClose": 3820.5,
+      "current": 3609,
+      "previousClose": 3778,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BP.L": {
-      "current": 570.0999755859375,
-      "previousClose": 575,
+      "current": 542.7000122070312,
+      "previousClose": 570.0999755859375,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HSBA.L": {
-      "current": 1245,
-      "previousClose": 1253.4000244140625,
+      "current": 1199.800048828125,
+      "previousClose": 1245,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ULVR.L": {
-      "current": 5045,
-      "previousClose": 5078,
+      "current": 5055,
+      "previousClose": 5045,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BATS.L": {
-      "current": 4540,
-      "previousClose": 4550,
+      "current": 4510,
+      "previousClose": 4540,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "RIO.L": {
-      "current": 6141,
-      "previousClose": 6194,
+      "current": 6048,
+      "previousClose": 6141,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "AZN.L": {
-      "current": 14294,
-      "previousClose": 14458,
+      "current": 14192,
+      "previousClose": 14294,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NESN.SW": {
-      "current": 86.37000274658203,
-      "previousClose": 86.86000061035156,
+      "current": 86.5999984741211,
+      "previousClose": 86.37000274658203,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ASML.AS": {
-      "current": 1185,
-      "previousClose": 1200,
+      "current": 1150.4000244140625,
+      "previousClose": 1185,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ENEL.MI": {
-      "current": 9.98799991607666,
-      "previousClose": 10.043999671936035,
+      "current": 9.838000297546387,
+      "previousClose": 9.98799991607666,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ISP.MI": {
-      "current": 5.683000087738037,
-      "previousClose": 5.802999973297119,
+      "current": 5.486999988555908,
+      "previousClose": 5.683000087738037,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NOKIA": {
       "current": null,
@@ -2646,10 +2646,10 @@
       "updated": null
     },
     "ERIC": {
-      "current": 10.079999923706055,
+      "current": 10,
       "previousClose": 10.479999542236328,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TELEFONICA": {
       "current": null,
@@ -2670,34 +2670,34 @@
       "updated": null
     },
     "LMT": {
-      "current": 621.3099975585938,
+      "current": 618.3499755859375,
       "previousClose": 621.8099975585938,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "NOC": {
-      "current": 572.5750122070312,
+      "current": 573.969970703125,
       "previousClose": 572.1300048828125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "GD": {
-      "current": 376.07501220703125,
+      "current": 377.0799865722656,
       "previousClose": 379.4200134277344,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "LHX": {
-      "current": 263.5299987792969,
+      "current": 265.05999755859375,
       "previousClose": 263.5,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "HII": {
-      "current": 307.9273681640625,
+      "current": 309.3800048828125,
       "previousClose": 307.9800109863281,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "FBAZM": {
       "current": null,
@@ -2706,106 +2706,106 @@
       "updated": null
     },
     "PCG": {
-      "current": 14.0600004196167,
+      "current": 14,
       "previousClose": 14.329999923706055,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PL": {
-      "current": 12.635000228881836,
+      "current": 12.359999656677246,
       "previousClose": 11.819999694824219,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SMCI": {
-      "current": 22.59000015258789,
+      "current": 22.3700008392334,
       "previousClose": 23.8700008392334,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ARM": {
-      "current": 152.97000122070312,
+      "current": 152.1199951171875,
       "previousClose": 161.13999938964844,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ON": {
-      "current": 62.130001068115234,
+      "current": 61.66999816894531,
       "previousClose": 64.48999786376953,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TSM": {
-      "current": 324.8900146484375,
+      "current": 324.260009765625,
       "previousClose": 341.42999267578125,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "BABA": {
-      "current": 85.61499786376953,
+      "current": 85.29000091552734,
       "previousClose": 87.55000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "TCEHY": {
-      "current": 43.90999984741211,
+      "current": 43.9900016784668,
       "previousClose": 44.4900016784668,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "9988.HK": {
-      "current": 85.80000305175781,
-      "previousClose": 85.80000305175781,
+      "current": 84.4000015258789,
+      "previousClose": 85.30000305175781,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "INDA": {
-      "current": 52.380001068115234,
+      "current": 52.45000076293945,
       "previousClose": 53.09000015258789,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "KWEB": {
-      "current": 21.649999618530273,
+      "current": 21.68000030517578,
       "previousClose": 21.81999969482422,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "MCHI": {
-      "current": 46.709999084472656,
+      "current": 46.65999984741211,
       "previousClose": 47.189998626708984,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "ASHR": {
-      "current": 29.905000686645508,
+      "current": 29.8700008392334,
       "previousClose": 30.100000381469727,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "IEMG": {
-      "current": 69.87999725341797,
+      "current": 69.69999694824219,
       "previousClose": 72.11000061035156,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "SIXZ": {
-      "current": 31.260000228881836,
+      "current": 31.110000610351562,
       "previousClose": 31.601999282836914,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "PDBC": {
-      "current": 13.135000228881836,
+      "current": 13.125,
       "previousClose": 13.3100004196167,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     "DJP": {
-      "current": 46.029998779296875,
+      "current": 46.02000045776367,
       "previousClose": 46.5099983215332,
       "changePercent": null,
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     }
   },
   "history": {
@@ -66910,7 +66910,8 @@
         "2026-11-13": 68249.2734375,
         "2026-11-20": 58798.98046875,
         "2026-11-27": 59866.37109375,
-        "2026-12-04": 45358.2890625
+        "2026-12-04": 45358.2890625,
+        "2026-12-11": 46535.73828125
       },
       "monthly": {
         "2014-09-30": 386.9440002441406,
@@ -67115,7 +67116,8 @@
         "2026-11-13": 1927.5888671875,
         "2026-11-20": 1619.43212890625,
         "2026-11-27": 1661.083251953125,
-        "2026-12-04": 1412.350341796875
+        "2026-12-04": 1412.350341796875,
+        "2026-12-11": 1442.7900390625
       },
       "monthly": {
         "2017-11-30": 447.114013671875,
@@ -67282,7 +67284,8 @@
         "2026-11-13": 78.09608459472656,
         "2026-11-20": 68.74751281738281,
         "2026-11-27": 71.58027648925781,
-        "2026-12-04": 57.58253479003906
+        "2026-12-04": 57.58253479003906,
+        "2026-12-11": 56.93000030517578
       },
       "monthly": {
         "2020-04-30": 0.6910449862480164,
@@ -67420,7 +67423,8 @@
         "2026-11-13": 629.433349609375,
         "2026-11-20": 539.0029907226562,
         "2026-11-27": 554.1807861328125,
-        "2026-12-04": 428.86383056640625
+        "2026-12-04": 428.86383056640625,
+        "2026-12-11": 439.3399963378906
       },
       "monthly": {
         "2017-11-30": 1.9969700574874878,
@@ -67587,7 +67591,8 @@
         "2026-11-13": 1.009443998336792,
         "2026-11-20": 0.9097070097923279,
         "2026-11-27": 0.9480000138282776,
-        "2026-12-04": 0.7342020273208618
+        "2026-12-04": 0.7342020273208618,
+        "2026-12-11": 0.7773000001907349
       },
       "monthly": {
         "2017-11-30": 0.2508780062198639,
@@ -67754,7 +67759,8 @@
         "2026-11-13": 0.168162003159523,
         "2026-11-20": 0.14291100203990936,
         "2026-11-27": 0.14826400578022003,
-        "2026-12-04": 0.12095200270414352
+        "2026-12-04": 0.12095200270414352,
+        "2026-12-11": 0.12453000247478485
       },
       "monthly": {
         "2017-11-30": 0.11988300085067749,
@@ -67921,7 +67927,8 @@
         "2026-11-13": 0.06441199779510498,
         "2026-11-20": 0.054283998906612396,
         "2026-11-27": 0.057666998356580734,
-        "2026-12-04": 0.04685100167989731
+        "2026-12-04": 0.04685100167989731,
+        "2026-12-11": 0.046959999948740005
       },
       "monthly": {
         "2017-11-30": 0.002078999998047948,
@@ -68088,7 +68095,8 @@
         "2026-11-13": 0.8173810243606567,
         "2026-11-20": 0.6614329814910889,
         "2026-11-27": 0.668524980545044,
-        "2026-12-04": 0.5066699981689453
+        "2026-12-04": 0.5066699981689453,
+        "2026-12-11": 0.5304999947547913
       },
       "monthly": {
         "2020-08-31": 6.300020217895508,
@@ -68226,7 +68234,8 @@
         "2026-11-13": 9.831422805786133,
         "2026-11-20": 8.530904769897461,
         "2026-11-27": 9.356253623962402,
-        "2026-12-04": 7.532638072967529
+        "2026-12-04": 7.532638072967529,
+        "2026-12-11": 7.041999816894531
       },
       "monthly": {
         "2017-11-30": 0.1704609990119934,
@@ -68393,7 +68402,8 @@
         "2026-11-13": 8.221081733703613,
         "2026-11-20": 6.5106000900268555,
         "2026-11-27": 6.604458808898926,
-        "2026-12-04": 5.424590110778809
+        "2026-12-04": 5.424590110778809,
+        "2026-12-11": 5.568999767303467
       },
       "monthly": {
         "2020-09-30": 4.322546005249023,
@@ -68530,7 +68540,8 @@
         "2026-11-13": 1.3708620071411133,
         "2026-11-20": 1.2243030071258545,
         "2026-11-27": 1.2256070375442505,
-        "2026-12-04": 0.9447100162506104
+        "2026-12-04": 0.9447100162506104,
+        "2026-12-11": 0.9954000115394592
       },
       "monthly": {
         "2019-03-31": 3.62432599067688,
@@ -68681,7 +68692,8 @@
         "2026-11-13": 49.32375717163086,
         "2026-11-20": 40.56166076660156,
         "2026-11-27": 45.09900665283203,
-        "2026-12-04": 33.59149932861328
+        "2026-12-04": 33.59149932861328,
+        "2026-12-11": 36.354000091552734
       },
       "monthly": {
         "2014-09-30": 4.474730014801025,
@@ -68886,7 +68898,8 @@
         "2026-11-13": 221.2701873779297,
         "2026-11-20": 194.3829345703125,
         "2026-11-27": 206.85922241210938,
-        "2026-12-04": 172.25807189941406
+        "2026-12-04": 172.25807189941406,
+        "2026-12-11": 179.6999969482422
       },
       "monthly": {
         "2017-11-30": 1389.780029296875,
@@ -69053,7 +69066,8 @@
         "2026-11-13": 0.14596199989318848,
         "2026-11-20": 0.12747900187969208,
         "2026-11-27": 0.12670999765396118,
-        "2026-12-04": 0.10336499661207199
+        "2026-12-04": 0.10336499661207199,
+        "2026-12-11": 0.1189740002155304
       },
       "monthly": {
         "2017-11-30": 0.07287099957466125,
@@ -69220,7 +69234,8 @@
         "2026-11-13": 0.08510500192642212,
         "2026-11-20": 0.07327400147914886,
         "2026-11-27": 0.0811619982123375,
-        "2026-12-04": 0.10564299672842026
+        "2026-12-04": 0.10564299672842026,
+        "2026-12-11": 0.09661000221967697
       },
       "monthly": {
         "2019-06-30": 1.4347820281982422,
@@ -69368,7 +69383,8 @@
         "2026-11-13": 0.00506999995559454,
         "2026-11-20": 0.004476999863982201,
         "2026-11-27": 0.004991999827325344,
-        "2026-12-04": 0.0037320000119507313
+        "2026-12-04": 0.0037320000119507313,
+        "2026-12-11": 0.003918999806046486
       },
       "monthly": {
         "2018-08-31": 0.017142999917268753,
@@ -69526,7 +69542,8 @@
         "2026-11-13": 0.7092639803886414,
         "2026-11-20": 0.5351489782333374,
         "2026-11-27": 0.5337079763412476,
-        "2026-12-04": 0.3945220112800598
+        "2026-12-04": 0.3945220112800598,
+        "2026-12-11": 0.3824000060558319
       },
       "monthly": {
         "2017-12-31": 20.07819938659668,
@@ -69692,7 +69709,8 @@
         "2026-11-13": 2.496762990951538,
         "2026-11-20": 2.0204410552978516,
         "2026-11-27": 1.9962270259857178,
-        "2026-12-04": 1.5053130388259888
+        "2026-12-04": 1.5053130388259888,
+        "2026-12-11": 1.5341999530792236
       },
       "monthly": {
         "2021-05-31": 114.80200958251953,
@@ -69815,7 +69833,8 @@
         "2026-11-13": 3719.5,
         "2026-11-20": 3574.5,
         "2026-11-27": 3643,
-        "2026-12-04": 3757.5
+        "2026-12-04": 3757.5,
+        "2026-12-11": 3609
       },
       "monthly": {
         "2012-01-31": 2240.5,
@@ -69994,7 +70013,8 @@
         "2026-11-13": 574.9000244140625,
         "2026-11-20": 549.7999877929688,
         "2026-11-27": 551.5999755859375,
-        "2026-12-04": 566.5
+        "2026-12-04": 566.5,
+        "2026-12-11": 542.7000122070312
       },
       "monthly": {
         "2012-01-31": 470.8500061035156,
@@ -70173,7 +70193,8 @@
         "2026-11-13": 1354.4000244140625,
         "2026-11-20": 1234,
         "2026-11-27": 1268.800048828125,
-        "2026-12-04": 1278.199951171875
+        "2026-12-04": 1278.199951171875,
+        "2026-12-11": 1199.800048828125
       },
       "monthly": {
         "2012-01-31": 529.7000122070312,
@@ -70352,7 +70373,8 @@
         "2026-11-13": 4987.5,
         "2026-11-20": 4887.5,
         "2026-11-27": 5040,
-        "2026-12-04": 5108
+        "2026-12-04": 5108,
+        "2026-12-11": 5055
       },
       "monthly": {
         "2012-01-31": 2188.1083984375,
@@ -70531,7 +70553,8 @@
         "2026-11-13": 4656,
         "2026-11-20": 4401,
         "2026-11-27": 4599,
-        "2026-12-04": 4668
+        "2026-12-04": 4668,
+        "2026-12-11": 4510
       },
       "monthly": {
         "2012-01-31": 2917,
@@ -70710,7 +70733,8 @@
         "2026-11-13": 6296,
         "2026-11-20": 5640,
         "2026-11-27": 5800,
-        "2026-12-04": 6171
+        "2026-12-04": 6171,
+        "2026-12-11": 6048
       },
       "monthly": {
         "2012-01-31": 3805,
@@ -70889,7 +70913,8 @@
         "2026-11-13": 13982,
         "2026-11-20": 13412,
         "2026-11-27": 13964,
-        "2026-12-04": 14568
+        "2026-12-04": 14568,
+        "2026-12-11": 14192
       },
       "monthly": {
         "2012-01-31": 3054.5,
@@ -71066,7 +71091,8 @@
         "2026-11-13": 87.72000122070312,
         "2026-11-20": 85.55000305175781,
         "2026-11-27": 87.33999633789062,
-        "2026-12-04": 88.33999633789062
+        "2026-12-04": 88.33999633789062,
+        "2026-12-11": 86.5999984741211
       },
       "monthly": {
         "2012-01-31": 52.75,
@@ -71238,7 +71264,8 @@
         "2026-11-13": 1338.800048828125,
         "2026-11-20": 1168,
         "2026-11-27": 1198,
-        "2026-12-04": 1235
+        "2026-12-04": 1235,
+        "2026-12-11": 1150.4000244140625
       },
       "monthly": {
         "2012-01-31": 42.64285659790039,
@@ -71419,7 +71446,8 @@
         "2026-11-13": 9.954999923706055,
         "2026-11-20": 9.416000366210938,
         "2026-11-27": 9.657999992370605,
-        "2026-12-04": 9.954000473022461
+        "2026-12-04": 9.954000473022461,
+        "2026-12-11": 9.838000297546387
       },
       "monthly": {
         "2012-01-31": 3.125999927520752,
@@ -71592,7 +71620,8 @@
         "2026-11-13": 6.263000011444092,
         "2026-11-20": 5.901000022888184,
         "2026-11-27": 5.706999778747559,
-        "2026-12-04": 5.709000110626221
+        "2026-12-04": 5.709000110626221,
+        "2026-12-11": 5.486999988555908
       },
       "monthly": {
         "2012-01-31": 1.4600000381469727,
@@ -74117,7 +74146,8 @@
         "2026-11-13": 90.55000305175781,
         "2026-11-20": 83.3499984741211,
         "2026-11-27": 88.30000305175781,
-        "2026-12-04": 83.75
+        "2026-12-04": 83.75,
+        "2026-12-11": 84.4000015258789
       },
       "monthly": {
         "2019-12-31": 207.1999969482422,
@@ -75462,5 +75492,5 @@
       }
     }
   },
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
