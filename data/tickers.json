@@ -115,7 +115,7 @@
     {
       "symbol": "LYFT",
       "name": "Lyft, Inc.",
-      "exchange": "NAS",
+      "exchange": "NMS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -562,8 +562,8 @@
     },
     {
       "symbol": "CME",
-      "name": "CME Group Inc.",
-      "exchange": "NMS",
+      "name": "CME",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -3760,5 +3760,5 @@
       "currency": "USD"
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
