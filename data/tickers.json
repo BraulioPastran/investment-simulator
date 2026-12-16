@@ -9,8 +9,8 @@
     },
     {
       "symbol": "MSFT",
-      "name": "Microsoft Corporation",
-      "exchange": "NMS",
+      "name": "MSFT",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -646,8 +646,8 @@
     },
     {
       "symbol": "AON",
-      "name": "Aon plc",
-      "exchange": "NYQ",
+      "name": "AON",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
