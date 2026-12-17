@@ -2334,7 +2334,7 @@
       "updated": "2026-12-17"
     },
     "ITM": {
-      "current": 45.17499923706055,
+      "current": 45.18000030517578,
       "previousClose": 45.08000183105469,
       "changePercent": null,
       "updated": "2026-12-17"
@@ -2376,8 +2376,8 @@
       "updated": "2026-12-17"
     },
     "ARKB": {
-      "current": 15.039999961853027,
-      "previousClose": null,
+      "current": 14.489999771118164,
+      "previousClose": 15.039999961853027,
       "changePercent": null,
       "updated": "2026-12-17"
     },
@@ -2454,50 +2454,50 @@
       "updated": "2026-12-17"
     },
     "BTC-USD": {
-      "current": 44702.9609375,
-      "previousClose": 44234.39453125,
+      "current": 44943.30859375,
+      "previousClose": 43988.5390625,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ETH-USD": {
-      "current": 1389.9200439453125,
-      "previousClose": 1379.5850830078125,
+      "current": 1408.9000244140625,
+      "previousClose": 1358.83935546875,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "SOL-USD": {
-      "current": 55.150001525878906,
-      "previousClose": 54.86845016479492,
+      "current": 56.33000183105469,
+      "previousClose": 54.15407180786133,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "BNB-USD": {
-      "current": 433.2200012207031,
-      "previousClose": 430.6393737792969,
+      "current": 432.17999267578125,
+      "previousClose": 429.8341369628906,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "XRP-USD": {
-      "current": 0.7400000095367432,
-      "previousClose": 0.7413020133972168,
+      "current": 0.756600022315979,
+      "previousClose": 0.7330880165100098,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ADA-USD": {
-      "current": 0.12101999670267105,
-      "previousClose": 0.11960700154304504,
+      "current": 0.1264200061559677,
+      "previousClose": 0.1204179972410202,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "DOGE-USD": {
-      "current": 0.04456000030040741,
-      "previousClose": 0.044137001037597656,
+      "current": 0.04552000015974045,
+      "previousClose": 0.044050998985767365,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "DOT-USD": {
-      "current": 0.5455999970436096,
-      "previousClose": 0.5333769917488098,
+      "current": 0.5580000281333923,
+      "previousClose": 0.533577024936676,
       "changePercent": null,
       "updated": "2026-12-17"
     },
@@ -2508,14 +2508,14 @@
       "updated": "2026-09-19"
     },
     "LINK-USD": {
-      "current": 7.139999866485596,
-      "previousClose": 6.923447132110596,
+      "current": 7.427999973297119,
+      "previousClose": 6.9520440101623535,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "AVAX-USD": {
-      "current": 5.789999961853027,
-      "previousClose": 5.495285987854004,
+      "current": 5.892000198364258,
+      "previousClose": 5.674261093139648,
       "changePercent": null,
       "updated": "2026-12-17"
     },
@@ -2526,116 +2526,116 @@
       "updated": "2026-09-19"
     },
     "ATOM-USD": {
-      "current": 0.9294999837875366,
-      "previousClose": 0.9265999794006348,
+      "current": 0.9316999912261963,
+      "previousClose": 0.9268710017204285,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "LTC-USD": {
-      "current": 40.077999114990234,
-      "previousClose": 40.74156188964844,
+      "current": 40.00600051879883,
+      "previousClose": 40.27912902832031,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "BCH-USD": {
-      "current": 179.7100067138672,
-      "previousClose": 178.95486450195312,
+      "current": 183.16000366210938,
+      "previousClose": 175.41522216796875,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "XLM-USD": {
-      "current": 0.11404299736022949,
-      "previousClose": 0.1165589988231659,
+      "current": 0.11720699816942215,
+      "previousClose": 0.11356300115585327,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ALGO-USD": {
-      "current": 0.09523999691009521,
-      "previousClose": 0.09922699630260468,
+      "current": 0.09694000333547592,
+      "previousClose": 0.09671200066804886,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "VET-USD": {
-      "current": 0.00380500010214746,
-      "previousClose": 0.003725999966263771,
+      "current": 0.003871999913826585,
+      "previousClose": 0.003771000076085329,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "FIL-USD": {
-      "current": 0.4016000032424927,
-      "previousClose": 0.37548500299453735,
+      "current": 0.41519999504089355,
+      "previousClose": 0.39561599493026733,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ICP-USD": {
-      "current": 1.3758000135421753,
-      "previousClose": 1.4386839866638184,
+      "current": 1.4276000261306763,
+      "previousClose": 1.3632290363311768,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "SHEL.L": {
-      "current": 3509,
-      "previousClose": 3594.5,
+      "current": 3545.5,
+      "previousClose": 3490,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "BP.L": {
-      "current": 529.4000244140625,
-      "previousClose": 545.2999877929688,
+      "current": 535,
+      "previousClose": 525.4000244140625,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "HSBA.L": {
-      "current": 1180.199951171875,
-      "previousClose": 1215.199951171875,
+      "current": 1164.800048828125,
+      "previousClose": 1154.5999755859375,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ULVR.L": {
-      "current": 5091,
-      "previousClose": 5132,
+      "current": 4988,
+      "previousClose": 5066,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "BATS.L": {
-      "current": 4484,
-      "previousClose": 4522,
+      "current": 4418,
+      "previousClose": 4440,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "RIO.L": {
-      "current": 5849,
-      "previousClose": 5915,
+      "current": 5963,
+      "previousClose": 5789,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "AZN.L": {
-      "current": 13928,
-      "previousClose": 14174,
+      "current": 13524,
+      "previousClose": 13666,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "NESN.SW": {
-      "current": 86.33999633789062,
-      "previousClose": 87.69000244140625,
+      "current": 85.20999908447266,
+      "previousClose": 86.33999633789062,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ASML.AS": {
-      "current": 1197.4000244140625,
-      "previousClose": 1214.5999755859375,
+      "current": 1283.800048828125,
+      "previousClose": 1226,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ENEL.MI": {
-      "current": 9.9399995803833,
-      "previousClose": 9.96399974822998,
+      "current": 9.944999694824219,
+      "previousClose": 9.916999816894531,
       "changePercent": null,
       "updated": "2026-12-17"
     },
     "ISP.MI": {
-      "current": 5.4720001220703125,
-      "previousClose": 5.609000205993652,
+      "current": 5.478000164031982,
+      "previousClose": 5.425000190734863,
       "changePercent": null,
       "updated": "2026-12-17"
     },
@@ -2754,7 +2754,7 @@
       "updated": "2026-12-17"
     },
     "9988.HK": {
-      "current": 81.6500015258789,
+      "current": 82,
       "previousClose": 82.0999984741211,
       "changePercent": null,
       "updated": "2026-12-17"
