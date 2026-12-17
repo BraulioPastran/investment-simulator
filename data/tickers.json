@@ -86,8 +86,8 @@
     },
     {
       "symbol": "PYPL",
-      "name": "PayPal Holdings, Inc.",
-      "exchange": "NMS",
+      "name": "PYPL",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -640,7 +640,7 @@
     {
       "symbol": "CB",
       "name": "Chubb Limited",
-      "exchange": "NYSE",
+      "exchange": "NYQ",
       "type": "EQUITY",
       "currency": "USD"
     },
