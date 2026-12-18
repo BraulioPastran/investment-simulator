@@ -219,8 +219,8 @@
     },
     {
       "symbol": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
-      "exchange": "NMS",
+      "name": "CRWD",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -310,8 +310,8 @@
     },
     {
       "symbol": "AMAT",
-      "name": "AMAT",
-      "exchange": "",
+      "name": "Applied Materials, Inc.",
+      "exchange": "NMS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -499,8 +499,8 @@
     },
     {
       "symbol": "AXP",
-      "name": "American Express Company",
-      "exchange": "NYQ",
+      "name": "AXP",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
