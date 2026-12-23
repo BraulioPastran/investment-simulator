@@ -17,7 +17,7 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "exchange": "NAS",
+      "exchange": "NMS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -338,8 +338,8 @@
     },
     {
       "symbol": "CDNS",
-      "name": "Cadence Design Systems, Inc.",
-      "exchange": "NMS",
+      "name": "CDNS",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
