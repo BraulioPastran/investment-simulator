@@ -17,7 +17,7 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "exchange": "NMS",
+      "exchange": "NAS",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -458,7 +458,7 @@
     {
       "symbol": "BAC",
       "name": "Bank of America Corporation",
-      "exchange": "NYSE",
+      "exchange": "NYQ",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -3760,5 +3760,5 @@
       "currency": "USD"
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
