@@ -464,8 +464,8 @@
     },
     {
       "symbol": "WFC",
-      "name": "Wells Fargo & Company",
-      "exchange": "NYQ",
+      "name": "WFC",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -604,8 +604,8 @@
     },
     {
       "symbol": "MET",
-      "name": "MetLife, Inc.",
-      "exchange": "NYQ",
+      "name": "MET",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
