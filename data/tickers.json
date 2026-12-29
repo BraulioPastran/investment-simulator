@@ -149,8 +149,8 @@
     },
     {
       "symbol": "NET",
-      "name": "Cloudflare, Inc.",
-      "exchange": "NYSE",
+      "name": "NET",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -268,8 +268,8 @@
     },
     {
       "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "exchange": "NYQ",
+      "name": "ORCL",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
@@ -492,8 +492,8 @@
     },
     {
       "symbol": "MA",
-      "name": "Mastercard Incorporated",
-      "exchange": "NYQ",
+      "name": "MA",
+      "exchange": "",
       "type": "EQUITY",
       "currency": "USD"
     },
